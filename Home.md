@@ -1,3 +1,4 @@
+_This page corresponds to v0.1.0-alpha (first public release)_
 
 # How to use
 
@@ -25,6 +26,24 @@ The numeric editing table can change the units to make reading more convenient (
 
 A backup file (.bak extension) is created after the first save. It is still a good idea to make manual backups at this stage.
 
+# Building and running
+You will need an installation of Node.js
+If you want to build a binary package, yarn is also recommended.
+
+## Running 
+Clone or download the source code
+Open a Node.js aware command line on the created folder
+type 
+`npm install`
+to install dependencies
+then
+`npm start`
+Beware this will take about 1Gb on your hard drive !!!
+
+## Building
+Same as before but instead of `npm start` type `npm run make`
+You should get a folder under the **out** folder with the binary and supporting libraries (about 130Mb unzipped)
+
 # Todo
 * Improve robustness
 * Make the "About" popup
@@ -33,3 +52,4 @@ A backup file (.bak extension) is created after the first save. It is still a go
 
 # Future evolution
 Extend the application to the full manipulation/creation of the file through block diagrams
+Find a lighter runtime ?
