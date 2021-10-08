@@ -46,7 +46,6 @@ You should get a folder under the **out** folder with the binary and supporting 
 
 # Todo
 * Improve robustness
-* Make the "About" popup
 * Follow links in a file to be able to edit the whole aircraft configuration at once
 * Allow to put scaled images in the background to use publicly available curves as templates (digitization)
 
